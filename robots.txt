@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kimjonghyeon214.github.io/houseweep-suwon/sitemap.xml
+Sitemap: https://kimjonghyeon214.github.io/sitemap.xml
